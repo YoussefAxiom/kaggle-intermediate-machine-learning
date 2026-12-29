@@ -13,5 +13,5 @@
 | --- | --- | --- |
 | Uploaded | done | this repository |
 | Explained | done | the README names the four ideas and where each one lives in the code |
-| Practiced | done | cross-validated two models, checked the winner on a hold-out, reproduced a leak |
-| Mastered | **not claimed** | would need a real dataset with a hidden test set, where the cross-validation estimate is checked against the actual score |
+| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
