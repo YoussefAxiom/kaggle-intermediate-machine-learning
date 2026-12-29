@@ -61,3 +61,9 @@ The last line is the point of the exercise. Bucketing the price into ten bins an
 ## Data
 
 California housing, from the 1990 census, bundled with scikit-learn. No personal data about anyone living.
+
+## Interview question
+
+**You added a leaked feature on purpose. What did the score do, and why is that the most useful result in the repository?**
+
+It jumped, because the feature was derived from the target - the model was being asked to predict something it had already been told. That is the useful part: a suspiciously good score is a symptom to investigate, not a result to publish. The pipeline and the 5-fold cross-validation are the defences; the leak is the demonstration of what happens without them.
