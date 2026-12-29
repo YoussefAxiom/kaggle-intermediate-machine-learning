@@ -1,0 +1,10 @@
+rows: 20640  features after encoding: 8
+cells left empty on purpose: 2064
+
+linear regression MAE: 0.578 (+/- 0.005 across the 5 folds)
+gradient boosting MAE: 0.472 (+/- 0.005 across the 5 folds)
+
+best model is off by about 47 thousand dollars per district on average
+hold-out MAE on 25% of the rows: 0.478
+
+with the leaked price bucket added, MAE drops to 0.111 - which is the leak talking, not the model
