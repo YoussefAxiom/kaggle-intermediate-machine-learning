@@ -67,3 +67,7 @@ California housing, from the 1990 census, bundled with scikit-learn. No personal
 **You added a leaked feature on purpose. What did the score do, and why is that the most useful result in the repository?**
 
 It jumped, because the feature was derived from the target - the model was being asked to predict something it had already been told. That is the useful part: a suspiciously good score is a symptom to investigate, not a result to publish. The pipeline and the 5-fold cross-validation are the defences; the leak is the demonstration of what happens without them.
+
+## Interview question: what is data leakage, and how do you catch it?
+
+Leakage is any information in the training data that will not be available at prediction time, or that was computed using the target. It shows up as a score that is too good: here a feature derived from the target lifted the cross-validated score immediately, which is the tell. The practical defences are structural rather than clever - fit imputers and encoders inside the pipeline so they only ever see the training fold, split before you compute anything, and be suspicious of any feature that is only known after the event you are predicting. The demonstration in `housing_pipeline.py` adds a leaked feature on purpose so the size of the lie is visible.
